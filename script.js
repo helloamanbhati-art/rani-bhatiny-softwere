@@ -36,7 +36,7 @@ carousels.forEach((carousel) => {
   let currentX = 0;
 
   function slidesPerView() {
-    return window.innerWidth <= 760 ? 1 : 2;
+    return 1;
   }
 
   function rebuildDots() {
@@ -81,7 +81,7 @@ carousels.forEach((carousel) => {
 
   function restartAutoPlay() {
     window.clearInterval(autoPlayId);
-    autoPlayId = window.setInterval(goNext, 2800);
+    autoPlayId = window.setInterval(goNext, 2000);
   }
 
   previousButton.addEventListener("click", () => {
